@@ -1,1 +1,1 @@
-![Ninjaneer](https://uisacad5.uis.edu/~broge2/ninjaneers/ninjaneers.jpg)
+![Ninjaneer](https://uisacad5.uis.edu/~broge2/ninjaneers/ninjaneers.jpg =256x256)
