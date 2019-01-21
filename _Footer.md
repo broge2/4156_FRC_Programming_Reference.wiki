@@ -1,1 +1,1 @@
-<img src="https://uisacad5.uis.edu/~broge2/ninjaneers/ninjaneers.jpg" width=256 height=256>Ninjaneer</img>
+<img src="https://uisacad5.uis.edu/~broge2/ninjaneers/ninjaneers.jpg" width=256 height=256 alt=Ninjaneer />
