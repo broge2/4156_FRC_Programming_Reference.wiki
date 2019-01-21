@@ -5,6 +5,10 @@
 
 [30 Minute Tutorial on Java (YouTube) - Derek Banas](https://www.youtube.com/watch?v=WPvGqX-TXP0)
 
+[FRC Ask the Experts Crash Course on Java](https://www.youtube.com/watch?v=tR8wtXd2Ack)
+
+[FRC Official Documentation on Programming](https://wpilib.screenstepslive.com/s/currentCS/m/java)
+
 [Java 8 Reference - TutorialsPoint](https://www.tutorialspoint.com/java8/index.htm)
 
 [WPILib API](http://first.wpi.edu/FRC/roborio/release/docs/java/)
