@@ -1,1 +1,1 @@
-![Ninjaneer](https://drive.google.com/file/d/1U1uw5mFi-XETmWOJUEBSog9a2kpH6QzO/view?usp=sharing)
+![Ninjaneer](https://uisacad5.uis.edu/~broge2/ninjaneers/ninjaneers.jpg)
