@@ -1,1 +1,1 @@
-<a href="https://frc4156.uis.edu"><img src="https://uisacad5.uis.edu/~broge2/ninjaneers/ninjaneers.jpg" width=256 height=256 alt="Ninjaneer" /></a>
+<a href="http://frc4156.uis.edu"><img src="https://uisacad5.uis.edu/~broge2/ninjaneers/ninjaneers.jpg" width=256 height=256 alt="Ninjaneer" /></a>
