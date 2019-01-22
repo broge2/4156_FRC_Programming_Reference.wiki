@@ -1,6 +1,9 @@
 ## Java Programming
 [Java 8 JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
+FRC Has moved development off Eclipse and onto VS Code 2019.   They have their own VS editor found here.
+[FRC VS Code](https://github.com/wpilibsuite/allwpilib/releases)
+
 [Eclipse IDE](https://www.eclipse.org/)
 
 [30 Minute Tutorial on Java (YouTube) - Derek Banas](https://www.youtube.com/watch?v=WPvGqX-TXP0)
