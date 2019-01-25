@@ -19,3 +19,13 @@ FRC Has moved development off Eclipse and onto VS Code 2019.   They have their o
 [WPILib API](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 
 [Java 8 API](https://docs.oracle.com/javase/8/docs/api/)
+
+Software Version Control - Git
+
+[Main Page](https://git-scm.com/) (If using Windows get Git for Windows and install the GUI.  Makes life easier.  Otherwise get the GitLens extension for VS Code.  I recommend that one anyways but you need to install Git first.)
+
+[Pro Git Book](https://git-scm.com/book/en/v2) *Recommended
+
+[Other Git Resources](https://try.github.io/)
+
+[Even More Git Resources](https://hackr.io/tutorials/learn-git?sort=upvotes)
