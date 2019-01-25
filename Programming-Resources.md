@@ -20,7 +20,7 @@ FRC Has moved development off Eclipse and onto VS Code 2019.   They have their o
 
 [Java 8 API](https://docs.oracle.com/javase/8/docs/api/)
 
-Software Version Control - Git
+## Software Version Control - Git
 
 [Main Page](https://git-scm.com/) (If using Windows get Git for Windows and install the GUI.  Makes life easier.  Otherwise get the GitLens extension for VS Code.  I recommend that one anyways but you need to install Git first.)
 
@@ -29,3 +29,7 @@ Software Version Control - Git
 [Other Git Resources](https://try.github.io/)
 
 [Even More Git Resources](https://hackr.io/tutorials/learn-git?sort=upvotes)
+
+[Interactive Git Branching](https://learngitbranching.js.org/)
+
+[Organizing Branches](https://nvie.com/posts/a-successful-git-branching-model/)
